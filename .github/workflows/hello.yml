@@ -1,20 +1,23 @@
-# Workflow (No indentation requred for naming the workflo)
+# Workflow [No indentation required for naming the workflow]
 name: Hello
 
-# on tells when the workflow should run (given indentation by tab)
-on: 
+# On tells when workflow should run (Give indentation by tab)
+on:
   workflow_dispatch:
+
 # job tells what the workflow should do, there can be one or more than one jobs, hance we write jobs
 # jobs is an object so needs indentation
+
 jobs:
-   # 1st job (give indentation)
-   say-hello:
-   #creates an ephermal container with ubuntu runing
-   runs-on: ubuntu-latest
-   # that ephermal container will have setps to execute, hance name those setps and use run: run has the command
-   setps:
-     - name: say hello to eyeryone
-     run: echo "Hello Dosto"
+  # 1st jon (give indentation)
+  say-hello:
+    # Creates an ephermal cantainer with ubuntu running
+    runs-on: ubuntu-latest
+    # That ephermal container well have steps to execute, hence name those steps and use run: run has the command
+    steps:
+      - name: Say hello to everyone
+        run: echo "Hello Dosto"
+        
      
      
      
