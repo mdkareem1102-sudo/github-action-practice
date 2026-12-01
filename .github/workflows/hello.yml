@@ -1,5 +1,5 @@
 # Workflow (No indentation requred for naming the workflo)
-name: hello
+name: Hello
 
 # on tells when the workflow should run (given indentation by tab)
 on: 
